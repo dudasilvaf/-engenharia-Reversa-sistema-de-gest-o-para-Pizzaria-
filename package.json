@@ -1,0 +1,53 @@
+{
+  // 
+  // 11111111111111111111111111111111111111111111111111111111Nome do projeto (identificador do sistema)
+  "name": "sistema_pizzaria",
+
+  // Versão atual do sistema (segue padrão semântico: major.minor.patch)
+  "version": "2.0.0",
+
+  // Descrição do que o projeto faz
+  "description": "Sistema de pizzaria com SQLite (sql.js)",
+
+  // Arquivo principal que inicia a aplicação
+  "main": "index.js",
+
+  // Scripts que podem ser executados com npm
+  "scripts": {
+    // Inicia o sistema normalmente (produção ou teste simples)
+    "start": "node index.js",
+
+    // Inicia em modo desenvolvimento com recarregamento automático
+    "dev": "nodemon index.js",
+
+    // Executa um script para popular o banco de dados
+    "seed": "node seed.js"
+  },
+
+  // Dependências principais do projeto (usadas em produção)
+  "dependencies": {
+    // Biblioteca para criptografar senhas (hash)
+    "bcryptjs": "^3.0.3",
+
+    // Permite requisições de outros domínios (CORS)
+    "cors": "^2.8.5",
+
+    // Carrega variáveis de ambiente do arquivo .env
+    "dotenv": "^16.0.3",
+
+    // Framework para criar servidor e rotas (API)
+    "express": "^4.22.1",
+
+    // Criação e validação de tokens JWT (autenticação)
+    "jsonwebtoken": "^9.0.3",
+
+    // Banco de dados SQLite rodando em JavaScript
+    "sql.js": "^1.12.0"
+  },
+
+  // Dependências usadas apenas durante o desenvolvimento
+  "devDependencies": {
+    // Reinicia automaticamente o servidor ao salvar alterações
+    "nodemon": "^2.0.15"
+  }
+}
